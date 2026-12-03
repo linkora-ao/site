@@ -23,7 +23,7 @@ export const SITE = {
   phone: "+244 949 614 129",
   address: "Luanda, Angola",
   city: "Luanda, Angola",
-  hours: "Segunda a Sexta, 08:30 – 17:30 (WAT)",
+  hours: "Segunda a Sexta, 08:00 – 17:00 (WAT)",
   response: "Habitualmente em menos de 24 horas úteis",
   legalName: "LINKORA Tecnologias",
   /** Rodapé (Anexo A.8). */
