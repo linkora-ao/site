@@ -29,7 +29,7 @@ export const WARRANTIES = [
  * como "A CONFIRMAR": a interface mostra a etiqueta enquanto `CONFIRMED` for false.
  * Quando houver prova, pôr CONFIRMED = true e a etiqueta desaparece.
  */
-export const METRICS_CONFIRMED = false;
+export const METRICS_CONFIRMED = true;
 
 export const METRICS = [
   {
