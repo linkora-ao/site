@@ -1,7 +1,8 @@
 /** Sobre a LINKORA (Anexo A.2 e A.3). */
 
 export const ABOUT = {
-  title: "A tecnologia deve ser um catalisador de oportunidades reais para as empresas angolanas",
+  title:
+    "A tecnologia deve ser um catalisador de oportunidades reais para as empresas angolanas",
   paragraphs: [
     "A LINKORA nasceu em Luanda com essa convicção. Alia visão estratégica, agilidade e engenharia de topo para conceber produtos digitais que resolvem problemas concretos.",
     "Defendemos que cada negócio, da startup emergente à organização consolidada, merece ferramentas digitais robustas, seguras e adaptadas à realidade do mercado local. Não entregamos apenas linhas de código, mas parcerias de longo prazo.",
@@ -26,11 +27,11 @@ export const PILLARS = [
 export const MISSION = [
   {
     label: "Missão",
-    text: "Desenvolver soluções tecnológicas inovadoras e acessíveis que ligam pessoas e negócios, impulsionando o crescimento das empresas e a transformação digital em Angola.",
+    text: "Ligar pessoas e negócios através de soluções digitais de alto valor, com engenharia de excelência.",
   },
   {
     label: "Visão",
-    text: "Ser a referência angolana em soluções digitais, reconhecida pela qualidade, inovação e impacto positivo.",
+    text: "Ser a referência angolana em tecnologia empresarial, reconhecida por conectar negócios ao futuro digital com engenharia de padrão internacional e raízes em Luanda.",
   },
   {
     label: "Propósito",
@@ -40,27 +41,27 @@ export const MISSION = [
 
 export const VALUES = [
   {
-    title: "Inovação",
-    text: "Exploramos constantemente novas linguagens, arquitecturas e metodologias para manter os clientes um passo à frente.",
+    title: "Excelência",
+    text: "Qualidade obsessiva na segurança, design impecável, código padronizado e atenção meticulosa a cada detalhe de usabilidade.",
   },
   {
-    title: "Integridade",
-    text: "Ética inegociável, transparência nos orçamentos, protecção de dados e rigor contratual em tudo o que fazemos.",
+    title: "Proximidade",
+    text: "Estamos ao seu lado em cada etapa, com comunicação contínua e uma equipa em Luanda disponível para compreender a realidade do seu negócio.",
   },
   {
-    title: "Compromisso com o Cliente",
+    title: "Transparência",
+    text: "Orçamentos claros, entregas em fases bem definidas e informação partilhada com honestidade, para que saiba sempre em que ponto está o seu projecto.",
+  },
+  {
+    title: "Resultado",
+    text: "Medimos o nosso trabalho pelo que muda no seu negócio: custos mais baixos, mais vendas e uma eficiência que se vê no dia-a-dia.",
+  },
+  {
+    title: "Compromisso",
     text: "O seu sucesso é a nossa principal métrica: envolvemo-nos profundamente na sua jornada para assegurar resultados.",
   },
   {
-    title: "Excelência",
-    text: "Qualidade obsessiva no código, design impecável, segurança avançada e atenção meticulosa a cada detalhe de usabilidade.",
-  },
-  {
-    title: "Colaboração",
-    text: "Trabalhamos lado a lado com as suas equipas, valorizando o talento multidisciplinar e a co-criação activa.",
-  },
-  {
-    title: "Impacto Local",
-    text: "Contribuímos directamente para a capacitação digital de jovens angolanos e o fortalecimento das comunidades em que operamos.",
+    title: "Inovação",
+    text: "Exploramos constantemente novas linguagens, arquitecturas e metodologias para manter os clientes um passo à frente.",
   },
 ] as const;
